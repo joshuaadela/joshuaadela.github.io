@@ -12,6 +12,7 @@
   <meta name="robots" content="{% if page.noindex %}noindex, nofollow{% else %}index, follow, max-image-preview:large, max-snippet:-1{% endif %}">
   <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | relative_url }}">
   <link rel="alternate" type="text/plain" title="LLM-friendly profile" href="{{ '/llms.txt' | relative_url }}">
+  <link rel="alternate" type="application/json" title="Profile (JSON Resume)" href="{{ '/ai/profile.json' | relative_url }}">
   {% seo title=false %}
   {% include schema.html %}
   <title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.tagline }}{% endif %}</title>

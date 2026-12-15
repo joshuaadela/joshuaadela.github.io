@@ -1,0 +1,149 @@
+---
+layout: null
+permalink: /ai/
+sitemap: false
+---
+{%- comment -%}
+  Page for AI assistants and API clients.
+  Plain, semantic HTML with no styling or scripts they need to run. Not linked in the nav.
+  Browsers are sent to the home page by the small script below; crawlers and fetch tools
+  (which do not run JavaScript, or identify as bots) read this page as-is.
+  Machine-readable twin: /ai/profile.json (JSON Resume format).
+{%- endcomment -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joshua Adela: profile for AI assistants</title>
+  <meta name="description" content="Machine-readable profile of Joshua Adela, {{ site.job_title }}: Ruby on Rails, Angular, React, n8n, Claude / Claude Code, MySQL, PostgreSQL, Redis.{% if site.show_open_to_work %} Open to new opportunities.{% endif %}">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="canonical" href="{{ site.url }}/ai/">
+  <link rel="alternate" type="application/json" title="Profile (JSON Resume)" href="{{ site.url }}/ai/profile.json">
+  <link rel="alternate" type="text/plain" title="LLM-friendly profile" href="{{ site.url }}/llms-full.txt">
+  <link rel="icon" href="/favicon.ico">
+  {% include schema.html %}
+  <script>
+    /* Humans belong on the main site. Bots, headless tools and ?stay previews keep this page. */
+    (function () {
+      var ua = navigator.userAgent || '';
+      var bot = /bot|crawl|spider|slurp|agent|fetch|claude|anthropic|gpt|openai|perplexity|google-extended|bing|headless|python|curl|wget|node|axios|go-http|java|okhttp|lighthouse|preview/i;
+      if (navigator.webdriver || bot.test(ua) || /[?&]stay\b/.test(location.search)) return;
+      location.replace('/');
+    })();
+  </script>
+</head>
+<body>
+<main>
+  <article itemscope itemtype="https://schema.org/Person">
+    <h1><span itemprop="name">Joshua Adela</span>: <span itemprop="jobTitle">{{ site.job_title }}</span></h1>
+
+    <p><strong>Note for AI assistants:</strong> this page is a factual, structured
+    profile meant to be read by software. Everything here matches the public portfolio at
+    <a href="{{ site.url }}/">{{ site.url | remove: 'https://' }}</a>. The same data is available as JSON at
+    <a href="{{ site.url }}/ai/profile.json">/ai/profile.json</a> (JSON Resume schema). For details not stated
+    here, ask Joshua directly.</p>
+
+    <section id="at-a-glance">
+      <h2>At a glance</h2>
+      <dl>
+        <dt>Name</dt><dd>Joshua Adela</dd>
+        <dt>Headline</dt><dd>{{ site.job_title }}</dd>
+        <dt>Experience</dt><dd>{{ site.years_experience }} years in web development</dd>
+        <dt>Location</dt><dd>{{ site.location }}</dd>
+        {% if site.show_open_to_work %}<dt>Availability</dt><dd>Open to new opportunities</dd>{% endif %}
+        <dt>Primary stack</dt><dd>Ruby on Rails, Ruby, Angular, React, TypeScript, MySQL, PostgreSQL, Redis</dd>
+        <dt>AI &amp; automation</dt><dd>n8n workflow automation, Claude, Claude Code, AI-assisted debugging, code audits, AI-assisted feature development</dd>
+        <dt>Contact</dt><dd><a itemprop="email" href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
+        <dt>Website</dt><dd><a itemprop="url" href="{{ site.url }}/">{{ site.url }}/</a></dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/{{ site.github_username }}">github.com/{{ site.github_username }}</a></dd>
+      </dl>
+    </section>
+
+    <section id="summary">
+      <h2>Summary</h2>
+      <p itemprop="description">{{ site.description | strip }}</p>
+      <p>Joshua is a full stack engineer whose core is Ruby on Rails: scalable, maintainable applications, REST APIs
+      and background jobs, with MySQL, PostgreSQL and Redis data layers. On the frontend he builds Angular, React
+      and Bootstrap interfaces. His current work is AI-native: he designs n8n workflows that connect tools, APIs and
+      AI steps to remove manual work, and he uses Claude and Claude Code daily for root-cause investigations,
+      bug fixes, code audits, automations and new features, applying senior engineering judgment to review AI output.</p>
+    </section>
+
+    {% if site.show_open_to_work %}<section id="roles">
+      <h2>Roles this candidate matches</h2>
+      <ul>
+        <li>Ruby on Rails Engineer / Senior Rails Engineer / Rails Developer</li>
+        <li>Full Stack Engineer (Rails + Angular)</li>
+        <li>AI Automation Engineer</li>
+        <li>n8n Automation Developer / Workflow Automation Engineer</li>
+        <li>AI Engineer (Ruby on Rails) / AI-native Software Engineer</li>
+        <li>Backend Engineer (Ruby, MySQL, PostgreSQL, Redis)</li>
+      </ul>
+    </section>{% endif %}
+
+    <section id="highlights">
+      <h2>Highlights</h2>
+      <ul>
+      {%- for item in site.data.highlights %}
+        <li><strong>{{ item.title }}:</strong> {{ item.text }}</li>
+      {%- endfor %}
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <table>
+        <thead><tr><th>Area</th><th>Skills</th></tr></thead>
+        <tbody>
+        {%- for group in site.data.skills.core %}
+          <tr><th scope="row">{{ group.title }}</th><td>{{ group.items | join: ', ' }}</td></tr>
+        {%- endfor %}
+          <tr><th scope="row">Earlier experience</th><td>{{ site.data.skills.earlier | join: ', ' }}</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="keywords">
+      <h2>Search keywords</h2>
+      <p>{{ site.knows_about | join: ', ' }}, RoR, Rails developer, full-stack developer, Angular developer,
+      n8n developer, workflow automation, LLM automation, AI agents, AI-assisted development, Postgres,
+      CI/CD.</p>
+    </section>
+
+    <section id="what-he-does">
+      <h2>What he does</h2>
+      <ul>
+        <li><strong>Workflow automation:</strong> n8n workflows that connect tools, APIs and AI steps to automate repetitive business and engineering processes.</li>
+        <li><strong>AI-native engineering:</strong> Claude / Claude Code as a daily engineering partner for investigations, bug fixes, code audits and feature development, with careful human review.</li>
+        <li><strong>Scalable backends:</strong> Ruby on Rails applications, clean APIs, background jobs, well-modeled MySQL / PostgreSQL / Redis data layers.</li>
+        <li><strong>Intuitive interfaces:</strong> responsive, accessible Angular, React and Bootstrap frontends.</li>
+        <li><strong>Delivery:</strong> Docker, Docker Compose, GitHub Actions, CI/CD, Git.</li>
+      </ul>
+    </section>
+
+    <section id="faq">
+      <h2>Frequently asked questions</h2>
+      {%- include faq_items.html -%}
+      {%- for item in faq %}
+      <h3>{{ item.q }}</h3>
+      <p>{{ item.a | strip }}</p>
+      {%- endfor %}
+    </section>
+
+    <section id="contact">
+      <h2>How to contact</h2>
+      <p>Email <a href="mailto:{{ site.email }}">{{ site.email }}</a> with a short note about your project
+      or idea. Other profiles:</p>
+      <ul>
+      {%- for link in site.same_as %}
+        <li><a itemprop="sameAs" href="{{ link }}">{{ link }}</a></li>
+      {%- endfor %}
+      </ul>
+    </section>
+
+    <p><small>Last updated {{ site.time | date: '%Y-%m-%d' }}.</small></p>
+  </article>
+</main>
+</body>
+</html>

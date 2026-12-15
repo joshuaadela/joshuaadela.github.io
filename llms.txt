@@ -27,6 +27,8 @@ Joshua Adela is a {{ site.job_title }} with {{ site.years_experience }} years in
 - [Home]({{ site.url }}/): Portfolio, skills and contact
 - [About]({{ site.url }}/about/): Background and experience
 - [Full profile]({{ site.url }}/llms-full.txt): Complete plain-text profile
+- [Structured profile]({{ site.url }}/ai/): Structured profile for AI assistants
+- [Structured profile JSON]({{ site.url }}/ai/profile.json): Same data in JSON Resume format
 {%- for link in site.same_as %}
 - [{{ link | remove: 'https://' | remove: 'www.' | split: '/' | first }}]({{ link }})
 {%- endfor %}

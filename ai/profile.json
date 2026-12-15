@@ -1,0 +1,55 @@
+---
+layout: null
+permalink: /ai/profile.json
+sitemap: false
+---
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Joshua Adela",
+    "label": {{ site.job_title | jsonify }},
+    "email": {{ site.email | jsonify }},
+    "url": "{{ site.url }}/",
+    "summary": {{ site.description | strip | jsonify }},
+    "profiles": [
+      { "network": "GitHub", "username": {{ site.github_username | jsonify }}, "url": "https://github.com/{{ site.github_username }}" },
+      { "network": "LinkedIn", "username": "joshuaadela", "url": "https://www.linkedin.com/in/joshuaadela/" },
+      { "network": "X", "username": {{ site.twitter_username | jsonify }}, "url": "https://x.com/{{ site.twitter_username }}" }
+    ]
+  },
+  "skills": [
+    {%- for group in site.data.skills.core %}
+    { "name": {{ group.title | jsonify }}, "keywords": {{ group.items | jsonify }} },
+    {%- endfor %}
+    { "name": "Earlier experience", "keywords": {{ site.data.skills.earlier | jsonify }} }
+  ],
+  "meta": {
+    "canonical": "{{ site.url }}/ai/profile.json",
+    "lastModified": "{{ site.time | date_to_xmlschema }}",
+    "x-profile": {
+      {% if site.show_open_to_work %}"availability": "Open to new opportunities",{% endif %}
+      "location": {{ site.location | jsonify }},
+      "yearsExperience": {{ site.years_experience }},
+      {% if site.show_open_to_work %}"targetRoles": [
+        "Ruby on Rails Engineer",
+        "Senior Rails Engineer",
+        "Full Stack Engineer (Rails + Angular)",
+        "AI Automation Engineer",
+        "n8n Automation Developer",
+        "AI Engineer (Ruby on Rails)",
+        "Backend Engineer (Ruby, MySQL, PostgreSQL, Redis)"
+      ],{% endif %}
+      "knowsAbout": {{ site.knows_about | jsonify }},
+      "sameAs": {{ site.same_as | jsonify }},
+      "humanProfile": "{{ site.url }}/",
+      "llmProfile": "{{ site.url }}/llms-full.txt",
+      "highlights": {{ site.data.highlights | map: "text" | jsonify }},
+      "faq": [
+        {%- include faq_items.html -%}
+        {%- for item in faq %}
+        { "q": {{ item.q | jsonify }}, "a": {{ item.a | strip | jsonify }} }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+  }
+}
