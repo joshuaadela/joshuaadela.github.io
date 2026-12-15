@@ -6,19 +6,19 @@ sitemap: false
 
 > {{ site.description | strip }}
 
-Joshua Adela is a {{ site.job_title }} with {{ site.years_experience }}+ years of professional experience. He is open to new opportunities.
+Joshua Adela is a {{ site.job_title }} with {{ site.years_experience }} years in web development.{% if site.show_open_to_work %} He is open to new opportunities.{% endif %}
 
 ## Profile
 
 - Role: {{ site.job_title }}
-- Core stack: Ruby, Ruby on Rails, Angular, JavaScript, PostgreSQL, MySQL, Redis
+- Core stack: Ruby, Ruby on Rails, Angular, React, TypeScript, JavaScript, MySQL, PostgreSQL, Redis
 - AI & automation: n8n workflow automation, Claude, Claude Code, AI-assisted debugging, code audits, AI-assisted feature development
 - DevOps & tooling: Docker, Docker Compose, GitHub Actions, CI/CD, Git
 - Earlier experience: {{ site.data.skills.earlier | join: ', ' }}
 - Contact: {{ site.email }}
 
 ## Frequently asked questions
-{% for item in site.data.faq %}
+{% include faq_items.html %}{% for item in faq %}
 ### {{ item.q }}
 {{ item.a | strip }}
 {% endfor %}

@@ -2,19 +2,19 @@
 core:
   - title: Backend
     icon: fa-solid fa-server
-    items: [Ruby, Ruby on Rails, REST APIs, Background jobs]
+    items: [Ruby, Ruby on Rails, REST APIs, Background jobs (Sidekiq), Multi-tenant architecture]
   - title: AI & Automation
     icon: fa-solid fa-robot
-    items: [Claude, Claude Code, n8n, Workflow automation, AI-assisted debugging, Code audits]
+    items: [Claude, Claude Code, n8n, Workflow automation, AI-assisted debugging, Code audits, Sentry, AppSignal]
   - title: Frontend
     icon: fa-solid fa-layer-group
-    items: [Angular, Bootstrap, JavaScript, HTML5, CSS3 / Sass]
+    items: [Angular, React, TypeScript, JavaScript, Bootstrap, HTML5, CSS3 / Sass]
   - title: Data
     icon: fa-solid fa-database
-    items: [PostgreSQL, MySQL, Redis, Data analysis]
+    items: [MySQL, PostgreSQL, Redis, Data analysis]
   - title: DevOps & Delivery
     icon: fa-brands fa-docker
-    items: [Docker, Docker Compose, GitHub Actions, CI/CD]
+    items: [Docker, Docker Compose, GitHub Actions, CI/CD, RSpec, Release management]
   - title: Tooling & Platforms
     icon: fa-solid fa-code-branch
     items: [Git, GitHub, GitHub Pages, Jekyll, Liquid]
@@ -25,5 +25,4 @@ earlier:
   - PHP / CodeIgniter
   - WordPress
   - Spree Commerce
-  - React
   - Tailwind CSS

@@ -1,3 +1,4 @@
+{%- include faq_items.html -%}
 {%- assign person_id = site.url | append: '/#person' -%}
 <script type="application/ld+json">
 {
@@ -35,7 +36,7 @@
       "@type": "FAQPage",
       "@id": "{{ site.url }}/#faq",
       "mainEntity": [
-        {%- for item in site.data.faq %}
+        {%- for item in faq %}
         {
           "@type": "Question",
           "name": {{ item.q | jsonify }},

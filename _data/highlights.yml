@@ -1,0 +1,19 @@
+# Cards shown in the "Highlights" section.
+- title: School system integrations
+  icon: fa-solid fa-school
+  text: Built SIS/LMS integrations with PowerSchool, ManageBac, Veracross, Blackbaud, iSAMS and Engage that sync 109,000+ students across 259 schools.
+- title: Self-serve onboarding
+  icon: fa-solid fa-file-arrow-up
+  text: Built bulk data uploaders that let 600+ schools onboard their own data the same day, with no engineering help.
+- title: Automated bug fixing
+  icon: fa-solid fa-bug
+  text: Wired Sentry and AppSignal alerts into n8n workflows with Claude, cutting bug fix turnaround from up to 5 days to same or next day.
+- title: Support automation
+  icon: fa-solid fa-headset
+  text: Built an agentic support API so a support team resolves common requests without developers running console scripts.
+- title: 2,500+ merged pull requests
+  icon: fa-solid fa-code-pull-request
+  text: Ten years of shipping on a multi-tenant Rails and Angular platform for university admissions.
+- title: JIL Admin (volunteer)
+  icon: fa-solid fa-church
+  text: Sole developer of a multi-tenant church management platform (Rails, React 18, TypeScript, MySQL, Sidekiq, Docker) serving 5 church branches.

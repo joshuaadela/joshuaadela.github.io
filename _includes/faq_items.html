@@ -1,0 +1,3 @@
+{%- comment -%} Sets `faq`: the base questions, plus the optional ones when their flag is on. {%- endcomment -%}
+{%- assign faq = site.data.faq -%}
+{%- if site.show_open_to_work -%}{%- assign faq = faq | concat: site.data.faq_open_to_work -%}{%- endif -%}

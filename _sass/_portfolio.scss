@@ -562,6 +562,10 @@ a {
   gap: 20px;
 }
 
+@media (min-width: 1025px) {
+  .cards-3 { grid-template-columns: repeat(3, 1fr); }
+}
+
 .card {
   position: relative;
   padding: 30px 26px;
@@ -845,6 +849,11 @@ a {
 @media (max-width: 1024px) {
   .cards,
   .skill-groups { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 761px) and (max-width: 900px) {
+  .nav-links a { padding-left: 9px; padding-right: 9px; font-size: 14px; white-space: nowrap; }
+  .brand-name { white-space: nowrap; }
 }
 
 @media (max-width: 900px) {
