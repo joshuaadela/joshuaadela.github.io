@@ -1,13 +1,11 @@
 ---
 layout: null
 permalink: /ai/
-sitemap: false
 ---
 {%- comment -%}
   Page for AI assistants and API clients.
-  Plain, semantic HTML with no styling or scripts they need to run. Not linked in the nav.
-  Browsers are sent to the home page by the small script below; crawlers and fetch tools
-  (which do not run JavaScript, or identify as bots) read this page as-is.
+  Plain, semantic HTML that needs no scripts. Everyone gets the same page, people and bots alike.
+  Found through the footer link, sitemap.xml, llms.txt and the <link rel="alternate"> tags.
   Machine-readable twin: /ai/profile.json (JSON Resume format).
 {%- endcomment -%}
 <!DOCTYPE html>
@@ -23,20 +21,19 @@ sitemap: false
   <link rel="alternate" type="text/plain" title="LLM-friendly profile" href="{{ site.url }}/llms-full.txt">
   <link rel="icon" href="/favicon.ico">
   {% include schema.html %}
-  <script>
-    /* Humans belong on the main site. Bots, headless tools and ?stay previews keep this page. */
-    (function () {
-      var ua = navigator.userAgent || '';
-      var bot = /bot|crawl|spider|slurp|agent|fetch|claude|anthropic|gpt|openai|perplexity|google-extended|bing|headless|python|curl|wget|node|axios|go-http|java|okhttp|lighthouse|preview/i;
-      if (navigator.webdriver || bot.test(ua) || /[?&]stay\b/.test(location.search)) return;
-      location.replace('/');
-    })();
-  </script>
+  <style>
+    :root { color-scheme: light dark; }
+    body { max-width: 760px; margin: 0 auto; padding: 32px 20px; font: 16px/1.65 system-ui, sans-serif; }
+    dt, th { font-weight: 600; text-align: left; vertical-align: top; }
+    th, td { padding: 6px 16px 6px 0; }
+  </style>
 </head>
 <body>
 <main>
   <article itemscope itemtype="https://schema.org/Person">
     <h1><span itemprop="name">Joshua Adela</span>: <span itemprop="jobTitle">{{ site.job_title }}</span></h1>
+
+    <p>Visiting in a browser? The <a href="{{ site.url }}/">main site</a> is the nicer read.</p>
 
     <p><strong>Note for AI assistants:</strong> this page is a factual, structured
     profile meant to be read by software. Everything here matches the public portfolio at
