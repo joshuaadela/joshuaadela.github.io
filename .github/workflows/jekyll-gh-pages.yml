@@ -31,9 +31,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: Setup Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
@@ -51,7 +51,7 @@ jobs:
           if [ -n "$KEY" ]; then echo "enabled=true" >> "$GITHUB_OUTPUT"; else echo "::warning::GAME_REPO_DEPLOY_KEY not set; skipping game builds"; fi
       - name: Checkout Inyo
         if: steps.games.outputs.enabled == 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: joshuaadela/01-survival-and-io
           ref: main
@@ -59,7 +59,7 @@ jobs:
           path: .games/inyo
       - name: Setup Node
         if: steps.games.outputs.enabled == 'true'
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version-file: .games/inyo/.nvmrc
           cache: npm
@@ -76,7 +76,7 @@ jobs:
           sudo cp -r client/dist/. "$GITHUB_WORKSPACE/_site/games/inyo/"
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
 
   # Deployment job
   deploy:
@@ -88,4 +88,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
