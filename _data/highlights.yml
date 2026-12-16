@@ -1,7 +1,7 @@
 # Cards shown in the "Highlights" section.
 - title: School system integrations
   icon: fa-solid fa-school
-  text: Built SIS/LMS integrations with PowerSchool, ManageBac, Veracross, Blackbaud, iSAMS and Engage that sync 109,000+ students across 259 schools.
+  text: Built SIS/LMS integrations with PowerSchool, ManageBac, Veracross, Blackbaud, iSAMS and Engage that sync 100,000+ students across 250+ schools.
 - title: Self-serve onboarding
   icon: fa-solid fa-file-arrow-up
   text: Built bulk data uploaders that let 600+ schools onboard their own data the same day, with no engineering help.
