@@ -40,7 +40,7 @@ years_experience: 16
 location: "Batangas, Philippines · Remote"
 
 # Optional content, off by default. Set to true to show it.
-show_open_to_work: false # hero badge, extra FAQ entry (_data/faq_open_to_work.yml), llms.txt lines
+show_open_to_work: true  # hero badge, extra FAQ entry (_data/faq_open_to_work.yml), llms.txt lines
 show_cv: false           # "Download CV" button; needs /assets/Joshua_Adela_CV.pdf
 
 # Public profiles that are "the same person". Search engines and AI assistants use
